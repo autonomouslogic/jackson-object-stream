@@ -1,5 +1,9 @@
 Jackson Object Stream
 
+## <small>0.2.40 (2026-12-11)</small>
+
+* fix(deps): update all non-major dependencies (#94) ([3db2489](https://github.com/autonomouslogic/jackson-object-stream/commit/3db2489)), closes [#94](https://github.com/autonomouslogic/jackson-object-stream/issues/94)
+
 ## [0.2.39](https://github.com/autonomouslogic/jackson-object-stream/compare/0.2.38...0.2.39) (2026-11-02)
 
 
